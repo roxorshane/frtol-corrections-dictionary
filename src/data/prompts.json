@@ -1,0 +1,2837 @@
+[
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Alpha",
+    "cap413": "AL FAH",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Bravo",
+    "cap413": "BRAH VOH",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Charlie",
+    "cap413": "CHAR LEE",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Delta",
+    "cap413": "DELL TAH",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Echo",
+    "cap413": "ECK OH",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Foxtrot",
+    "cap413": "FOKS TROT",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Golf",
+    "cap413": "GOLF",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Hotel",
+    "cap413": "HO TELL",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "India",
+    "cap413": "IN DEE AH",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Juliett",
+    "cap413": "JEW LEE ETT",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Kilo",
+    "cap413": "KEY LOH",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Lima",
+    "cap413": "LEE MAH",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Mike",
+    "cap413": "MIKE",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "November",
+    "cap413": "NO VEM BER",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Oscar",
+    "cap413": "OSS CAH",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Papa",
+    "cap413": "PAH PAH",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Quebec",
+    "cap413": "KEH BECK",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Romeo",
+    "cap413": "ROW ME OH",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Sierra",
+    "cap413": "SEE AIR RAH",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Tango",
+    "cap413": "TANG GO",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Uniform",
+    "cap413": "YOU NEE FORM",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Victor",
+    "cap413": "VIK TAH",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Whiskey",
+    "cap413": "WISS KEY",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "X-ray",
+    "cap413": "ECKS RAY",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Yankee",
+    "cap413": "YANG KEE",
+    "notes": null
+  },
+  {
+    "category": "1 Phonetic Alpha",
+    "displayText": null,
+    "expectedText": "Zulu",
+    "cap413": "ZOO LOO",
+    "notes": null
+  },
+  {
+    "category": "2 Numbers",
+    "displayText": "0",
+    "expectedText": "Zero",
+    "cap413": "ZERO",
+    "notes": null
+  },
+  {
+    "category": "2 Numbers",
+    "displayText": "1",
+    "expectedText": "One",
+    "cap413": "WUN",
+    "notes": null
+  },
+  {
+    "category": "2 Numbers",
+    "displayText": "2",
+    "expectedText": "Two",
+    "cap413": "TOO",
+    "notes": null
+  },
+  {
+    "category": "2 Numbers",
+    "displayText": "3",
+    "expectedText": "Three",
+    "cap413": "TREE",
+    "notes": null
+  },
+  {
+    "category": "2 Numbers",
+    "displayText": "4",
+    "expectedText": "Four",
+    "cap413": "FOWER",
+    "notes": null
+  },
+  {
+    "category": "2 Numbers",
+    "displayText": "5",
+    "expectedText": "Five",
+    "cap413": "FIFE",
+    "notes": null
+  },
+  {
+    "category": "2 Numbers",
+    "displayText": "6",
+    "expectedText": "Six",
+    "cap413": "SIX",
+    "notes": null
+  },
+  {
+    "category": "2 Numbers",
+    "displayText": "7",
+    "expectedText": "Seven",
+    "cap413": "SEVEN",
+    "notes": null
+  },
+  {
+    "category": "2 Numbers",
+    "displayText": "8",
+    "expectedText": "Eight",
+    "cap413": "AIT",
+    "notes": null
+  },
+  {
+    "category": "2 Numbers",
+    "displayText": "9",
+    "expectedText": "Niner",
+    "cap413": "NINER",
+    "notes": null
+  },
+  {
+    "category": "2 Numbers",
+    "displayText": null,
+    "expectedText": "Decimal",
+    "cap413": "DAY SEE MAL",
+    "notes": null
+  },
+  {
+    "category": "2 Numbers",
+    "displayText": null,
+    "expectedText": "Hundred",
+    "cap413": "HUN DRED",
+    "notes": null
+  },
+  {
+    "category": "2 Numbers",
+    "displayText": null,
+    "expectedText": "Thousand",
+    "cap413": "TOUSAND",
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Roger",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Wilco",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Affirm",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Negative",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Say again",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Standby",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Correction",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Mayday",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Pan Pan",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Request",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Cleared",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Approved",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Contact",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Monitor",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Unable",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Disregard",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Readback",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Break",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Acknowledge",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "QNH",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "QFE",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Squawk",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Hectopascals",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Safetycom",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "Freecall",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "MATZ",
+    "cap413": null,
+    "notes": "Spoken as 'mats'"
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "ATIS",
+    "cap413": null,
+    "notes": "Spoken as 'ay-tis'"
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "VFR",
+    "cap413": null,
+    "notes": "Spoken as 'vee-eff-are'"
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "IFR",
+    "cap413": null,
+    "notes": "Spoken as 'eye-eff-are'"
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "ATZ",
+    "cap413": null,
+    "notes": "Spoken as 'ay-tee-zed'"
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "POB",
+    "cap413": null,
+    "notes": "Persons on board"
+  },
+  {
+    "category": "3 RT Standard Terms",
+    "displayText": null,
+    "expectedText": "PA-28",
+    "cap413": null,
+    "notes": "Accept: P A twenty eight, P A two eight, PA twenty eight"
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "North Weald",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Norwich",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Wolverhampton",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Marham",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Wittering",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Farnborough",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Cambridge",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Birmingham",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Duxford",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Cranfield",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Biggin Hill",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Southend",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Stansted",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Luton",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Shoreham",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Bristol",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Exeter",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Cardiff",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Coventry",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Oxford",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Lydd",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Bournemouth",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Southampton",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "East Midlands",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "London City",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Wattisham",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Boscombe Down",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Brize Norton",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Coningsby",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Cranwell",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Cosford",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Lakenheath",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Mildenhall",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Honington",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Manston",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Andrewsfield",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Earls Colne",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Stapleford",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Elstree",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Denham",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Fairoaks",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Blackbushe",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Lasham",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Goodwood",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Compton Abbas",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Dunkeswell",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Bodmin",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Fenland",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Halfpenny Green",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "8 Aerodrome Names",
+    "displayText": null,
+    "expectedText": "Wellesbourne Mountford",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "North Weald Radio",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Norwich Tower",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Norwich Approach",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Farnborough Approach",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Farnborough Radar",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "London Information",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Scottish Information",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Marham Zone",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Marham Approach",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Birmingham Radar",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Birmingham Approach",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Cambridge Tower",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Duxford Information",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Wattisham Zone",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Cranfield Approach",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Southend Radar",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Southend Approach",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Southend Tower",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Luton Tower",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Luton Approach",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Bristol Radar",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Exeter Approach",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Exeter Tower",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Cardiff Approach",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "East Midlands Radar",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "London Centre",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Brize Zone",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Cosford Approach",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Coventry Tower",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Oxford Approach",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Radio",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Ground",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Radar",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Tower",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Approach",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "9 Station Callsigns",
+    "displayText": null,
+    "expectedText": "Director",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": null,
+    "expectedText": "Academy",
+    "cap413": null,
+    "notes": "schoolMode: academy"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": null,
+    "expectedText": "Weald",
+    "cap413": null,
+    "notes": "schoolMode: nwft"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Academy 01",
+    "expectedText": "Academy zero one",
+    "cap413": null,
+    "notes": "schoolMode: academy"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Academy 02",
+    "expectedText": "Academy zero two",
+    "cap413": null,
+    "notes": "schoolMode: academy"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Academy 03",
+    "expectedText": "Academy zero three",
+    "cap413": null,
+    "notes": "schoolMode: academy"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Academy 10",
+    "expectedText": "Academy one zero",
+    "cap413": null,
+    "notes": "schoolMode: academy"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Academy 11",
+    "expectedText": "Academy one one",
+    "cap413": null,
+    "notes": "schoolMode: academy"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Academy 12",
+    "expectedText": "Academy one two",
+    "cap413": null,
+    "notes": "schoolMode: academy"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Weald 01",
+    "expectedText": "Weald zero one",
+    "cap413": null,
+    "notes": "schoolMode: nwft"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Weald 02",
+    "expectedText": "Weald zero two",
+    "cap413": null,
+    "notes": "schoolMode: nwft"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Weald 03",
+    "expectedText": "Weald zero three",
+    "cap413": null,
+    "notes": "schoolMode: nwft"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Weald 10",
+    "expectedText": "Weald one zero",
+    "cap413": null,
+    "notes": "schoolMode: nwft"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Weald 11",
+    "expectedText": "Weald one one",
+    "cap413": null,
+    "notes": "schoolMode: nwft"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Weald 12",
+    "expectedText": "Weald one two",
+    "cap413": null,
+    "notes": "schoolMode: nwft"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "North Weald Radio, Academy 01",
+    "expectedText": "North Weald Radio, Academy zero one",
+    "cap413": null,
+    "notes": "schoolMode: academy"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "North Weald Radio, Weald 10",
+    "expectedText": "North Weald Radio, Weald one zero",
+    "cap413": null,
+    "notes": "schoolMode: nwft"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Academy 01, ready for departure",
+    "expectedText": "Academy zero one, ready for departure",
+    "cap413": null,
+    "notes": "schoolMode: academy"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Weald 12, runway vacated",
+    "expectedText": "Weald one two, runway vacated",
+    "cap413": null,
+    "notes": "schoolMode: nwft"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Academy 01, request airfield information",
+    "expectedText": "Academy zero one, request airfield information",
+    "cap413": null,
+    "notes": "schoolMode: academy"
+  },
+  {
+    "category": "10 North Weald Custom",
+    "displayText": "Weald 10, downwind Runway 02",
+    "expectedText": "Weald one zero, downwind runway zero two",
+    "cap413": null,
+    "notes": "schoolMode: nwft"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 01",
+    "expectedText": "Runway zero one",
+    "cap413": "ZERO WUN",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 02",
+    "expectedText": "Runway zero two",
+    "cap413": "ZERO TOO",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 03",
+    "expectedText": "Runway zero three",
+    "cap413": "ZERO TREE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 04",
+    "expectedText": "Runway zero four",
+    "cap413": "ZERO FOWER",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 05",
+    "expectedText": "Runway zero five",
+    "cap413": "ZERO FIFE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 06",
+    "expectedText": "Runway zero six",
+    "cap413": "ZERO SIX",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 07",
+    "expectedText": "Runway zero seven",
+    "cap413": "ZERO SEVEN",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 08",
+    "expectedText": "Runway zero eight",
+    "cap413": "ZERO AIT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 09",
+    "expectedText": "Runway zero niner",
+    "cap413": "ZERO NINER",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 10",
+    "expectedText": "Runway one zero",
+    "cap413": "WUN ZERO",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 11",
+    "expectedText": "Runway one one",
+    "cap413": "WUN WUN",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 12",
+    "expectedText": "Runway one two",
+    "cap413": "WUN TOO",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 13",
+    "expectedText": "Runway one three",
+    "cap413": "WUN TREE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 14",
+    "expectedText": "Runway one four",
+    "cap413": "WUN FOWER",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 15",
+    "expectedText": "Runway one five",
+    "cap413": "WUN FIFE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 16",
+    "expectedText": "Runway one six",
+    "cap413": "WUN SIX",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 17",
+    "expectedText": "Runway one seven",
+    "cap413": "WUN SEVEN",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 18",
+    "expectedText": "Runway one eight",
+    "cap413": "WUN AIT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 19",
+    "expectedText": "Runway one niner",
+    "cap413": "WUN NINER",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 20",
+    "expectedText": "Runway two zero",
+    "cap413": "TOO ZERO",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 21",
+    "expectedText": "Runway two one",
+    "cap413": "TOO WUN",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 22",
+    "expectedText": "Runway two two",
+    "cap413": "TOO TOO",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 23",
+    "expectedText": "Runway two three",
+    "cap413": "TOO TREE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 24",
+    "expectedText": "Runway two four",
+    "cap413": "TOO FOWER",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 25",
+    "expectedText": "Runway two five",
+    "cap413": "TOO FIFE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 26",
+    "expectedText": "Runway two six",
+    "cap413": "TOO SIX",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 27",
+    "expectedText": "Runway two seven",
+    "cap413": "TOO SEVEN",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 28",
+    "expectedText": "Runway two eight",
+    "cap413": "TOO AIT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 29",
+    "expectedText": "Runway two niner",
+    "cap413": "TOO NINER",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 30",
+    "expectedText": "Runway three zero",
+    "cap413": "TREE ZERO",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 31",
+    "expectedText": "Runway three one",
+    "cap413": "TREE WUN",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 32",
+    "expectedText": "Runway three two",
+    "cap413": "TREE TOO",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 33",
+    "expectedText": "Runway three three",
+    "cap413": "TREE TREE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 34",
+    "expectedText": "Runway three four",
+    "cap413": "TREE FOWER",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 35",
+    "expectedText": "Runway three five",
+    "cap413": "TREE FIFE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 36",
+    "expectedText": "Runway three six",
+    "cap413": "TREE SIX",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 06L",
+    "expectedText": "Runway zero six left",
+    "cap413": "ZERO SIX LEFT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 06R",
+    "expectedText": "Runway zero six right",
+    "cap413": "ZERO SIX RIGHT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 06C",
+    "expectedText": "Runway zero six centre",
+    "cap413": "ZERO SIX CENTRE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 09L",
+    "expectedText": "Runway zero niner left",
+    "cap413": "ZERO NINER LEFT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 09R",
+    "expectedText": "Runway zero niner right",
+    "cap413": "ZERO NINER RIGHT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 09C",
+    "expectedText": "Runway zero niner centre",
+    "cap413": "ZERO NINER CENTRE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 14L",
+    "expectedText": "Runway one four left",
+    "cap413": "WUN FOWER LEFT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 14R",
+    "expectedText": "Runway one four right",
+    "cap413": "WUN FOWER RIGHT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 14C",
+    "expectedText": "Runway one four centre",
+    "cap413": "WUN FOWER CENTRE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 18L",
+    "expectedText": "Runway one eight left",
+    "cap413": "WUN AIT LEFT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 18R",
+    "expectedText": "Runway one eight right",
+    "cap413": "WUN AIT RIGHT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 18C",
+    "expectedText": "Runway one eight centre",
+    "cap413": "WUN AIT CENTRE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 21L",
+    "expectedText": "Runway two one left",
+    "cap413": "TOO WUN LEFT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 21R",
+    "expectedText": "Runway two one right",
+    "cap413": "TOO WUN RIGHT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 21C",
+    "expectedText": "Runway two one centre",
+    "cap413": "TOO WUN CENTRE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 24L",
+    "expectedText": "Runway two four left",
+    "cap413": "TOO FOWER LEFT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 24R",
+    "expectedText": "Runway two four right",
+    "cap413": "TOO FOWER RIGHT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 24C",
+    "expectedText": "Runway two four centre",
+    "cap413": "TOO FOWER CENTRE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 27L",
+    "expectedText": "Runway two seven left",
+    "cap413": "TOO SEVEN LEFT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 27R",
+    "expectedText": "Runway two seven right",
+    "cap413": "TOO SEVEN RIGHT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 27C",
+    "expectedText": "Runway two seven centre",
+    "cap413": "TOO SEVEN CENTRE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 28L",
+    "expectedText": "Runway two eight left",
+    "cap413": "TOO AIT LEFT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 28R",
+    "expectedText": "Runway two eight right",
+    "cap413": "TOO AIT RIGHT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 28C",
+    "expectedText": "Runway two eight centre",
+    "cap413": "TOO AIT CENTRE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 33L",
+    "expectedText": "Runway three three left",
+    "cap413": "TREE TREE LEFT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 33R",
+    "expectedText": "Runway three three right",
+    "cap413": "TREE TREE RIGHT",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 33C",
+    "expectedText": "Runway three three centre",
+    "cap413": "TREE TREE CENTRE",
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 02 Grass",
+    "expectedText": "Runway zero two grass",
+    "cap413": "ZERO TOO GRASS",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 02 Hard",
+    "expectedText": "Runway zero two hard",
+    "cap413": "ZERO TOO HARD",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 06 Grass",
+    "expectedText": "Runway zero six grass",
+    "cap413": "ZERO SIX GRASS",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 06 Hard",
+    "expectedText": "Runway zero six hard",
+    "cap413": "ZERO SIX HARD",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 09 Grass",
+    "expectedText": "Runway zero niner grass",
+    "cap413": "ZERO NINER GRASS",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 09 Hard",
+    "expectedText": "Runway zero niner hard",
+    "cap413": "ZERO NINER HARD",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 14 Grass",
+    "expectedText": "Runway one four grass",
+    "cap413": "WUN FOWER GRASS",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 14 Hard",
+    "expectedText": "Runway one four hard",
+    "cap413": "WUN FOWER HARD",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 20 Grass",
+    "expectedText": "Runway two zero grass",
+    "cap413": "TOO ZERO GRASS",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 20 Hard",
+    "expectedText": "Runway two zero hard",
+    "cap413": "TOO ZERO HARD",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 24 Grass",
+    "expectedText": "Runway two four grass",
+    "cap413": "TOO FOWER GRASS",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 24 Hard",
+    "expectedText": "Runway two four hard",
+    "cap413": "TOO FOWER HARD",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 27 Grass",
+    "expectedText": "Runway two seven grass",
+    "cap413": "TOO SEVEN GRASS",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 27 Hard",
+    "expectedText": "Runway two seven hard",
+    "cap413": "TOO SEVEN HARD",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 33 Grass",
+    "expectedText": "Runway three three grass",
+    "cap413": "TREE TREE GRASS",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": "Runway 33 Hard",
+    "expectedText": "Runway three three hard",
+    "cap413": "TREE TREE HARD",
+    "notes": "Surface type qualifier"
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": null,
+    "expectedText": "left",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": null,
+    "expectedText": "right",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": null,
+    "expectedText": "centre",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": null,
+    "expectedText": "grass",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": null,
+    "expectedText": "hard",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "11 Runway Designators",
+    "displayText": null,
+    "expectedText": "runway",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "12 QNH Values",
+    "displayText": "QNH 1013",
+    "expectedText": "QNH one zero one three",
+    "cap413": "WUN ZERO WUN TREE",
+    "notes": null
+  },
+  {
+    "category": "12 QNH Values",
+    "displayText": "QNH 997 hectopascals",
+    "expectedText": "QNH niner niner seven hectopascals",
+    "cap413": "NINER NINER SEVEN",
+    "notes": "hectopascals required below 1000"
+  },
+  {
+    "category": "12 QNH Values",
+    "displayText": "QNH 1021",
+    "expectedText": "QNH one zero two one",
+    "cap413": "WUN ZERO TOO WUN",
+    "notes": null
+  },
+  {
+    "category": "12 QNH Values",
+    "displayText": "QNH 1008",
+    "expectedText": "QNH one zero zero eight",
+    "cap413": "WUN ZERO ZERO AIT",
+    "notes": null
+  },
+  {
+    "category": "12 QNH Values",
+    "displayText": "QNH 1019",
+    "expectedText": "QNH one zero one niner",
+    "cap413": "WUN ZERO WUN NINER",
+    "notes": null
+  },
+  {
+    "category": "12 QNH Values",
+    "displayText": "QNH 987 hectopascals",
+    "expectedText": "QNH niner eight seven hectopascals",
+    "cap413": "NINER AIT SEVEN",
+    "notes": "hectopascals required below 1000"
+  },
+  {
+    "category": "12 QNH Values",
+    "displayText": "QNH 1025",
+    "expectedText": "QNH one zero two five",
+    "cap413": "WUN ZERO TOO FIFE",
+    "notes": null
+  },
+  {
+    "category": "12 QNH Values",
+    "displayText": "QNH 1000",
+    "expectedText": "QNH one thousand",
+    "cap413": "WUN TOUSAND",
+    "notes": "Whole thousands spoken as word"
+  },
+  {
+    "category": "12 QNH Values",
+    "displayText": "QNH 995 hectopascals",
+    "expectedText": "QNH niner niner five hectopascals",
+    "cap413": "NINER NINER FIFE",
+    "notes": "hectopascals required below 1000"
+  },
+  {
+    "category": "12 QNH Values",
+    "displayText": "QNH 1015",
+    "expectedText": "QNH one zero one five",
+    "cap413": "WUN ZERO WUN FIFE",
+    "notes": null
+  },
+  {
+    "category": "12 QNH Values",
+    "displayText": "QNH 1032",
+    "expectedText": "QNH one zero three two",
+    "cap413": "WUN ZERO TREE TOO",
+    "notes": null
+  },
+  {
+    "category": "12 QNH Values",
+    "displayText": "QNH 1041",
+    "expectedText": "QNH one zero four one",
+    "cap413": "WUN ZERO FOWER WUN",
+    "notes": null
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 010 degrees",
+    "expectedText": "Heading zero one zero degrees",
+    "cap413": "ZERO WUN ZERO DEGREES",
+    "notes": "Ends in zero → degrees required"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 010",
+    "expectedText": "Heading zero one zero",
+    "cap413": "ZERO WUN ZERO",
+    "notes": "Without degrees — also common"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 090 degrees",
+    "expectedText": "Heading zero niner zero degrees",
+    "cap413": "ZERO NINER ZERO DEGREES",
+    "notes": "Ends in zero → degrees required"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 090",
+    "expectedText": "Heading zero niner zero",
+    "cap413": "ZERO NINER ZERO",
+    "notes": "Without degrees"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 130 degrees",
+    "expectedText": "Heading one three zero degrees",
+    "cap413": "WUN TREE ZERO DEGREES",
+    "notes": "Ends in zero → degrees required"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 130",
+    "expectedText": "Heading one three zero",
+    "cap413": "WUN TREE ZERO",
+    "notes": "Without degrees"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 155",
+    "expectedText": "Heading one five five",
+    "cap413": "WUN FIFE FIFE",
+    "notes": "Does not end in zero → no degrees"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 180 degrees",
+    "expectedText": "Heading one eight zero degrees",
+    "cap413": "WUN AIT ZERO DEGREES",
+    "notes": "Ends in zero → degrees required"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 180",
+    "expectedText": "Heading one eight zero",
+    "cap413": "WUN AIT ZERO",
+    "notes": "Without degrees"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 215",
+    "expectedText": "Heading two one five",
+    "cap413": "TOO WUN FIFE",
+    "notes": "Does not end in zero → no degrees"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 230 degrees",
+    "expectedText": "Heading two three zero degrees",
+    "cap413": "TOO TREE ZERO DEGREES",
+    "notes": "Ends in zero → degrees required"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 230",
+    "expectedText": "Heading two three zero",
+    "cap413": "TOO TREE ZERO",
+    "notes": "Without degrees"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 250 degrees",
+    "expectedText": "Heading two five zero degrees",
+    "cap413": "TOO FIFE ZERO DEGREES",
+    "notes": null
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 250",
+    "expectedText": "Heading two five zero",
+    "cap413": "TOO FIFE ZERO",
+    "notes": "Without degrees"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 270 degrees",
+    "expectedText": "Heading two seven zero degrees",
+    "cap413": "TOO SEVEN ZERO DEGREES",
+    "notes": null
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 270",
+    "expectedText": "Heading two seven zero",
+    "cap413": "TOO SEVEN ZERO",
+    "notes": "Without degrees"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 315",
+    "expectedText": "Heading three one five",
+    "cap413": "TREE WUN FIFE",
+    "notes": "Does not end in zero → no degrees"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 330 degrees",
+    "expectedText": "Heading three three zero degrees",
+    "cap413": "TREE TREE ZERO DEGREES",
+    "notes": null
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 330",
+    "expectedText": "Heading three three zero",
+    "cap413": "TREE TREE ZERO",
+    "notes": "Without degrees"
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 360 degrees",
+    "expectedText": "Heading three six zero degrees",
+    "cap413": "TREE SIX ZERO DEGREES",
+    "notes": null
+  },
+  {
+    "category": "Headings",
+    "displayText": "Heading 360",
+    "expectedText": "Heading three six zero",
+    "cap413": "TREE SIX ZERO",
+    "notes": "Without degrees"
+  },
+  {
+    "category": "Altitudes",
+    "displayText": "1,500 ft",
+    "expectedText": "one thousand five hundred feet",
+    "cap413": "WUN TOUSAND FIFE HUN DRED",
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": "Altitude 1,500 ft",
+    "expectedText": "altitude one thousand five hundred feet",
+    "cap413": null,
+    "notes": "With altitude prefix"
+  },
+  {
+    "category": "Altitudes",
+    "displayText": "2,200 ft",
+    "expectedText": "two thousand two hundred feet",
+    "cap413": "TOO TOUSAND TOO HUN DRED",
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": "3,000 ft",
+    "expectedText": "three thousand feet",
+    "cap413": "TREE TOUSAND",
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": "Altitude 2,500 ft",
+    "expectedText": "altitude two thousand five hundred feet",
+    "cap413": null,
+    "notes": "With altitude prefix"
+  },
+  {
+    "category": "Altitudes",
+    "displayText": "Height 1,000 ft",
+    "expectedText": "height one thousand feet",
+    "cap413": null,
+    "notes": "Height = QFE referenced"
+  },
+  {
+    "category": "Altitudes",
+    "displayText": "Climb 2,500 ft",
+    "expectedText": "climb two thousand five hundred feet",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": "Descend 1,500 ft",
+    "expectedText": "descend one thousand five hundred feet",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": "Not below 2,000 ft",
+    "expectedText": "not below two thousand feet",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": "Not above 3,400 ft",
+    "expectedText": "not above three thousand four hundred feet",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": "Maintain 3,000 ft",
+    "expectedText": "maintain three thousand feet",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": "Flight Level 70",
+    "expectedText": "flight level seven zero",
+    "cap413": null,
+    "notes": "FL spoken digit by digit"
+  },
+  {
+    "category": "Altitudes",
+    "displayText": "Flight Level 100",
+    "expectedText": "flight level one hundred",
+    "cap413": "WUN HUN DRED",
+    "notes": "Whole hundreds use 'hundred'"
+  },
+  {
+    "category": "Altitudes",
+    "displayText": "Flight Level 180",
+    "expectedText": "flight level one eight zero",
+    "cap413": "WUN AIT ZERO",
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": null,
+    "expectedText": "climb",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": null,
+    "expectedText": "descend",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": null,
+    "expectedText": "maintain",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": null,
+    "expectedText": "altitude",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": null,
+    "expectedText": "height",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": null,
+    "expectedText": "flight level",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": null,
+    "expectedText": "not above",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "Altitudes",
+    "displayText": null,
+    "expectedText": "not below",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "13 Frequency Values",
+    "displayText": "123.530",
+    "expectedText": "One two three decimal five three zero",
+    "cap413": "WUN TOO TREE DAY SEE MAL FIFE TREE ZERO",
+    "notes": "Last 2 not both 00 → all 6 digits"
+  },
+  {
+    "category": "13 Frequency Values",
+    "displayText": "119.355",
+    "expectedText": "One one niner decimal three five five",
+    "cap413": "WUN WUN NINER DAY SEE MAL TREE FIFE FIFE",
+    "notes": null
+  },
+  {
+    "category": "13 Frequency Values",
+    "displayText": "124.155",
+    "expectedText": "One two four decimal one five five",
+    "cap413": "WUN TOO FOWER DAY SEE MAL WUN FIFE FIFE",
+    "notes": null
+  },
+  {
+    "category": "13 Frequency Values",
+    "displayText": "133.440",
+    "expectedText": "One three three decimal four four zero",
+    "cap413": "WUN TREE TREE DAY SEE MAL FOWER FOWER ZERO",
+    "notes": null
+  },
+  {
+    "category": "13 Frequency Values",
+    "displayText": "122.100",
+    "expectedText": "One two two decimal one",
+    "cap413": "WUN TOO TOO DAY SEE MAL WUN",
+    "notes": "Last 2 are 00 → drop them"
+  },
+  {
+    "category": "13 Frequency Values",
+    "displayText": "120.965",
+    "expectedText": "One two zero decimal niner six five",
+    "cap413": "WUN TOO ZERO DAY SEE MAL NINER SIX FIFE",
+    "notes": null
+  },
+  {
+    "category": "13 Frequency Values",
+    "displayText": "128.655",
+    "expectedText": "One two eight decimal six five five",
+    "cap413": "WUN TOO AIT DAY SEE MAL SIX FIFE FIFE",
+    "notes": null
+  },
+  {
+    "category": "13 Frequency Values",
+    "displayText": "118.305",
+    "expectedText": "One one eight decimal three zero five",
+    "cap413": "WUN WUN AIT DAY SEE MAL TREE ZERO FIFE",
+    "notes": null
+  },
+  {
+    "category": "13 Frequency Values",
+    "displayText": "134.805",
+    "expectedText": "One three four decimal eight zero five",
+    "cap413": "WUN TREE FOWER DAY SEE MAL AIT ZERO FIFE",
+    "notes": null
+  },
+  {
+    "category": "13 Frequency Values",
+    "displayText": "121.500",
+    "expectedText": "One two one decimal five",
+    "cap413": "WUN TOO WUN DAY SEE MAL FIFE",
+    "notes": "Last 2 are 00 → drop them"
+  },
+  {
+    "category": "13 Frequency Values",
+    "displayText": "119.050",
+    "expectedText": "One one niner decimal zero five zero",
+    "cap413": "WUN WUN NINER DAY SEE MAL ZERO FIFE ZERO",
+    "notes": "Middle zero must be spoken"
+  },
+  {
+    "category": "13 Frequency Values",
+    "displayText": "118.000",
+    "expectedText": "One one eight decimal zero",
+    "cap413": "WUN WUN AIT DAY SEE MAL ZERO",
+    "notes": "Last 2 are 00 → drop; leading 0 kept"
+  },
+  {
+    "category": "14 Squawk Codes",
+    "displayText": "Squawk 7000",
+    "expectedText": "Squawk seven thousand",
+    "cap413": "SEVEN TOUSAND",
+    "notes": "Whole thousand"
+  },
+  {
+    "category": "14 Squawk Codes",
+    "displayText": "Squawk 4521",
+    "expectedText": "Squawk four five two one",
+    "cap413": "FOWER FIFE TOO WUN",
+    "notes": null
+  },
+  {
+    "category": "14 Squawk Codes",
+    "displayText": "Squawk 6512",
+    "expectedText": "Squawk six five one two",
+    "cap413": "SIX FIFE WUN TOO",
+    "notes": null
+  },
+  {
+    "category": "14 Squawk Codes",
+    "displayText": "Squawk 3577",
+    "expectedText": "Squawk three five seven seven",
+    "cap413": "TREE FIFE SEVEN SEVEN",
+    "notes": null
+  },
+  {
+    "category": "14 Squawk Codes",
+    "displayText": "Squawk 7700",
+    "expectedText": "Squawk seven seven zero zero",
+    "cap413": "SEVEN SEVEN ZERO ZERO",
+    "notes": "Emergency"
+  },
+  {
+    "category": "14 Squawk Codes",
+    "displayText": "Squawk 7600",
+    "expectedText": "Squawk seven six zero zero",
+    "cap413": "SEVEN SIX ZERO ZERO",
+    "notes": "Radio failure"
+  },
+  {
+    "category": "14 Squawk Codes",
+    "displayText": "Squawk 0030",
+    "expectedText": "Squawk zero zero three zero",
+    "cap413": "ZERO ZERO TREE ZERO",
+    "notes": "Lost — UK procedure"
+  },
+  {
+    "category": "14 Squawk Codes",
+    "displayText": "Squawk 2000",
+    "expectedText": "Squawk two thousand",
+    "cap413": "TOO TOUSAND",
+    "notes": "IFR conspicuity"
+  },
+  {
+    "category": "14 Squawk Codes",
+    "displayText": "Squawk 1000",
+    "expectedText": "Squawk one thousand",
+    "cap413": "WUN TOUSAND",
+    "notes": "Whole thousand"
+  },
+  {
+    "category": "14 Squawk Codes",
+    "displayText": null,
+    "expectedText": "Squawk conspicuity",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "14 Squawk Codes",
+    "displayText": null,
+    "expectedText": "Squawk ident",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Request airfield information",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Request taxi",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Ready for departure",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Runway vacated",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Request Basic Service",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Request Traffic Service",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Request MATZ penetration",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Request zone transit",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Pass your message",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Cleared to land",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Cleared for take off",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Line up and wait",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Hold position",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Go around",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Say again QNH",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Traffic in sight",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Looking",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Negative contact",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Taking off",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Changing to",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Transmitting blind",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Practice Pan",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Training fix",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Cancel Mayday",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Cancel Pan Pan",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Request joining instructions",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Request start up",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "Request departure information",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "downwind",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "crosswind",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "final",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "overhead",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "orbit",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "remain outside",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "service terminates",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "basic service",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "traffic service",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "traffic",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "ready",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "departure",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "taxi",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "pass your message",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "touch and go",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "full stop",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "go around",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "vacated",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "persons on board",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "local flight",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "request join",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "15 Common RT Phrases",
+    "displayText": null,
+    "expectedText": "inbound",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "North Weald Radio, G-OFLY, request airfield information, local flight, 2 POB",
+    "expectedText": "North Weald Radio, Golf Oscar Foxtrot Lima Yankee, request airfield information, local flight, two persons on board",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "Runway 02, QNH 1013, G-OFLY",
+    "expectedText": "Runway zero two, QNH one zero one three, Golf Oscar Foxtrot Lima Yankee",
+    "cap413": null,
+    "notes": "Full callsign in readback (ATSU has not abbreviated)"
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "Norwich Tower, G-OFLY, PA-28 on the main apron, request taxi, VFR to Marham, 1 POB",
+    "expectedText": "Norwich Tower, Golf Oscar Foxtrot Lima Yankee, PA-28 on the main apron, request taxi, VFR to Marham, one person on board",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "G-OFLY, ready for departure, Runway 27",
+    "expectedText": "Golf Oscar Foxtrot Lima Yankee, ready for departure, runway two seven",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "Farnborough Radar, G-ABCD, request Basic Service",
+    "expectedText": "Farnborough Radar, Golf Alpha Bravo Charlie Delta, request Basic Service",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "G-ABCD, PA-28, North Weald to Cambridge, 15 miles south, altitude 2000 ft, VFR, request Basic Service",
+    "expectedText": "Golf Alpha Bravo Charlie Delta, PA-28, North Weald to Cambridge, one five miles south, altitude two thousand feet, VFR, request Basic Service",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "Marham Zone, G-OFLY, request MATZ and ATZ penetration",
+    "expectedText": "Marham Zone, Golf Oscar Foxtrot Lima Yankee, request MATZ and ATZ penetration",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "Birmingham Radar, G-OFLY, PA-28, request zone transit",
+    "expectedText": "Birmingham Radar, Golf Oscar Foxtrot Lima Yankee, PA-28, request zone transit",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "MAYDAY MAYDAY MAYDAY, Farnborough Approach, G-OFLY, engine failure",
+    "expectedText": "Mayday Mayday Mayday, Farnborough Approach, Golf Oscar Foxtrot Lima Yankee, engine failure",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "PAN PAN PAN PAN PAN PAN, London Centre, G-OFLY, uncertain of position",
+    "expectedText": "Pan Pan Pan Pan Pan Pan, London Centre, Golf Oscar Foxtrot Lima Yankee, uncertain of position",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "Wolverhampton Information, G-OFLY, PA-28, 10 miles east, 2000 ft, inbound, request join",
+    "expectedText": "Wolverhampton Information, Golf Oscar Foxtrot Lima Yankee, PA-28, ten miles to the east, two thousand feet, inbound, request join",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "G-OFLY, downwind Runway 20",
+    "expectedText": "Golf Oscar Foxtrot Lima Yankee, downwind runway two zero",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "G-OFLY, final Runway 20, touch and go",
+    "expectedText": "Golf Oscar Foxtrot Lima Yankee, final runway two zero, touch and go",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "Safetycom, G-OFLY, overhead Fenland at 2000 ft",
+    "expectedText": "Safetycom, Golf Oscar Foxtrot Lima Yankee, overhead Fenland at two thousand feet",
+    "cap413": null,
+    "notes": null
+  },
+  {
+    "category": "16 Full Radio Calls",
+    "displayText": "North Weald Radio, Academy 01, PA-28 at Academy, request airfield information, local flight, 2 POB",
+    "expectedText": "North Weald Radio, Academy zero one, PA-28 at Academy, request airfield information, local flight, two persons on board",
+    "cap413": null,
+    "notes": "schoolMode: academy"
+  }
+]
