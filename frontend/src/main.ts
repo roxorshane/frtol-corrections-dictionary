@@ -34,6 +34,7 @@ speakBtn.addEventListener('click', () => {
       speakBtn.textContent = '⏹ Stop';
       speakBtn.classList.add('listening');
       speechStatus.textContent = 'Listening…';
+      speechStatus.style.color = '';
       speechStatus.classList.add('active');
       transcriptInput.value = '';
     },
@@ -41,13 +42,23 @@ speakBtn.addEventListener('click', () => {
       transcriptInput.value = transcript;
     },
     onError(message) {
-      speechStatus.textContent = message;
+      const isPermission = message.toLowerCase().includes('denied') || message.toLowerCase().includes('not-allowed');
+      speechStatus.innerHTML = isPermission
+        ? `${message} &mdash; click the <strong>lock icon</strong> in the address bar to allow microphone access, then refresh.`
+        : message;
       speechStatus.classList.remove('active');
+      speechStatus.style.color = 'var(--amber)';
+      // Reset button state so the user can retry
+      speakBtn.textContent = '🎤 Start Speaking';
+      speakBtn.classList.remove('listening');
+      stopRecognition = null;
     },
     onEnd() {
       speakBtn.textContent = '🎤 Start Speaking';
       speakBtn.classList.remove('listening');
-      speechStatus.textContent = 'Done';
+      if (speechStatus.style.color !== 'var(--amber)') {
+        speechStatus.textContent = 'Done';
+      }
       speechStatus.classList.remove('active');
       stopRecognition = null;
     },
