@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aviation STT Correction Engine</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <div class="header-badge">PoC</div>
+        <h1>Aviation STT Correction Engine</h1>
+        <p class="subtitle">ICAO Phraseology Feedback — Web Speech API + Semantic Normalization</p>
+      </header>
+
+      <main>
+        <!-- Input panel -->
+        <section class="panel" id="input-panel">
+          <h2 class="panel-title">Transmission Check</h2>
+
+          <label for="expected-input">Expected phrase (ICAO)</label>
+          <input
+            type="text"
+            id="expected-input"
+            placeholder="e.g. runway two three"
+            autocomplete="off"
+            spellcheck="false"
+          />
+
+          <div class="speech-row">
+            <button id="speak-btn" class="btn btn-primary">&#127908; Start Speaking</button>
+            <span id="speech-status" class="speech-status">Ready</span>
+          </div>
+
+          <label for="transcript-input">Heard transcript <span class="label-hint">(or type manually)</span></label>
+          <input
+            type="text"
+            id="transcript-input"
+            placeholder="Speech recognition result will appear here…"
+            autocomplete="off"
+            spellcheck="false"
+          />
+
+          <button id="analyze-btn" class="btn btn-analyze">Analyze</button>
+        </section>
+
+        <!-- Result panel -->
+        <section class="panel" id="result-panel" hidden>
+          <h2 class="panel-title">Result</h2>
+          <div id="result-content"></div>
+        </section>
+
+        <!-- Corrections panel -->
+        <section class="panel" id="corrections-panel">
+          <h2 class="panel-title">Learned Corrections DB</h2>
+          <button id="refresh-btn" class="btn btn-secondary">Refresh</button>
+          <div id="corrections-content">
+            <p class="dim">No corrections learned yet. Corrections appear after 5+ consistent mismatches with &ge;90% confidence.</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
