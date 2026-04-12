@@ -2,9 +2,11 @@ interface Props {
   displayText: string | null;
   expectedText: string;
   cap413: string | null;
-  flash: 'green' | 'amber' | null;
-  transcript: string;
+  flash: 'green' | 'blue' | 'amber' | null;
+  rawTranscript: string;
+  correctedTranscript: string;
   pressing: boolean;
+  processing: boolean;
 }
 
 export default function PromptDisplay({
@@ -12,20 +14,24 @@ export default function PromptDisplay({
   expectedText,
   cap413,
   flash,
-  transcript,
+  rawTranscript,
+  correctedTranscript,
   pressing,
+  processing,
 }: Props) {
   const text = displayText || expectedText;
 
   const cardStyle =
     flash === 'green'
       ? { backgroundColor: 'rgba(34, 197, 94, 0.12)', borderColor: 'rgba(34, 197, 94, 0.35)' }
+      : flash === 'blue'
+      ? { backgroundColor: 'rgba(59, 130, 246, 0.12)', borderColor: 'rgba(59, 130, 246, 0.35)' }
       : flash === 'amber'
       ? { backgroundColor: 'rgba(245, 158, 11, 0.12)', borderColor: 'rgba(245, 158, 11, 0.35)' }
       : { backgroundColor: 'rgba(255,255,255,0.04)', borderColor: 'rgba(255,255,255,0.08)' };
 
-  const transcriptColor =
-    flash === 'green' ? '#4ade80' : flash === 'amber' ? '#f59e0b' : '#6b7280';
+  const rawDiffersFromCorrected =
+    correctedTranscript && correctedTranscript.toLowerCase() !== rawTranscript.toLowerCase();
 
   return (
     <div className="flex-1 flex flex-col items-center justify-center px-5 py-4">
@@ -50,17 +56,50 @@ export default function PromptDisplay({
         )}
       </div>
 
-      <div className="mt-5 min-h-[1.75rem] px-4 text-center">
+      <div className="mt-5 min-h-[2.75rem] px-4 text-center">
         {pressing ? (
           <p className="italic text-sm" style={{ color: '#6b7280' }}>
-            {transcript || 'Listening\u2026'}
+            {rawTranscript || 'Listening'}
           </p>
-        ) : transcript ? (
-          <p
-            className="text-sm"
-            style={{ color: transcriptColor, transition: 'color 0.2s' }}
-          >
-            {transcript}
+        ) : processing ? (
+          <p className="italic text-sm animate-pulse" style={{ color: '#6b7280' }}>
+            Processing
+          </p>
+        ) : flash === 'green' ? (
+          <p className="text-sm font-medium" style={{ color: '#4ade80' }}>
+            Match ✓
+          </p>
+        ) : flash === 'blue' ? (
+          <>
+            <p className="text-sm font-medium" style={{ color: '#60a5fa' }}>
+              Correction applied ✓
+            </p>
+            {rawDiffersFromCorrected && (
+              <p className="text-xs mt-1" style={{ color: '#6b7280' }}>
+                Heard: {rawTranscript}
+              </p>
+            )}
+          </>
+        ) : flash === 'amber' ? (
+          <>
+            {rawDiffersFromCorrected ? (
+              <>
+                <p className="text-sm" style={{ color: '#f59e0b' }}>
+                  {correctedTranscript}
+                </p>
+                <p className="text-xs mt-1" style={{ color: '#6b7280' }}>
+                  Heard: {rawTranscript}
+                </p>
+              </>
+            ) : (
+              <p className="text-sm" style={{ color: '#f59e0b' }}>
+                {rawTranscript}
+              </p>
+            )}
+          </>
+        ) : rawTranscript ? (
+          <p className="italic text-sm" style={{ color: '#6b7280' }}>
+            {rawTranscript}
           </p>
         ) : null}
       </div>

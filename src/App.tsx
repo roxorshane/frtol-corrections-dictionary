@@ -1,8 +1,9 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import type { Prompt } from './types'
 import promptsData from './data/prompts.json'
 import CategoryList from './components/CategoryList'
 import CaptureSession from './components/CaptureSession'
+import { loadCorrections } from './lib/corrections'
 
 const allPrompts = promptsData as Prompt[]
 
@@ -18,12 +19,14 @@ export default function App() {
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null)
   const [sessionCaptures, setSessionCaptures] = useState<Record<string, number>>({})
 
+  useEffect(() => { void loadCorrections() }, [])
+
   const handleSampleSaved = (category: string) => {
     setSessionCaptures((prev) => ({ ...prev, [category]: (prev[category] ?? 0) + 1 }))
   }
 
   if (selectedCategory !== null) {
-    const categoryPrompts = categories.find(([cat]) => cat === selectedCategory)?.[1] ?? []
+    const categoryPrompts = categories.find(([cat]) => cat === selectedCategory)?.[1] ?? allPrompts;
     return (
       <CaptureSession
         category={selectedCategory}
@@ -36,7 +39,7 @@ export default function App() {
 
   return (
     <CategoryList
-      categories={categories}
+      categories={[...categories, ['All Prompts', allPrompts]]}
       sessionCaptures={sessionCaptures}
       onSelectCategory={setSelectedCategory}
     />
